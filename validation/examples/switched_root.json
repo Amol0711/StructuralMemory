@@ -1,0 +1,76 @@
+{
+  "source_doi": "10.1186/1471-2105-12-490",
+  "source_license": "https://creativecommons.org/licenses/by/2.0/",
+  "adaptation": "Synchronous endogenous updates with current external auxin. See PROVENANCE.md.",
+  "state_order": [
+    "IAA",
+    "ARF",
+    "PLT",
+    "SHR",
+    "JKD",
+    "MGP",
+    "SCR",
+    "WOX"
+  ],
+  "external_input": "AUXINS",
+  "tables": {
+    "IAA": {
+      "parents": [
+        "AUXINS"
+      ],
+      "outputs": "10"
+    },
+    "ARF": {
+      "parents": [
+        "IAA"
+      ],
+      "outputs": "10"
+    },
+    "PLT": {
+      "parents": [
+        "ARF"
+      ],
+      "outputs": "01"
+    },
+    "SHR": {
+      "parents": [
+        "SHR"
+      ],
+      "outputs": "01"
+    },
+    "JKD": {
+      "parents": [
+        "SHR",
+        "SCR"
+      ],
+      "outputs": "0001"
+    },
+    "MGP": {
+      "parents": [
+        "SHR",
+        "SCR",
+        "WOX"
+      ],
+      "outputs": "00000010"
+    },
+    "SCR": {
+      "parents": [
+        "SHR",
+        "JKD",
+        "MGP",
+        "SCR"
+      ],
+      "outputs": "0000000001000101"
+    },
+    "WOX": {
+      "parents": [
+        "ARF",
+        "SHR",
+        "MGP",
+        "SCR",
+        "WOX"
+      ],
+      "outputs": "00000000000000000000000000110001"
+    }
+  }
+}
