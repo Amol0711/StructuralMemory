@@ -1,6 +1,5 @@
 # Input timing and population growth reversals in probabilistic Boolean networks
 
-Jiahao Wu, Zicong Xia and Amol Yerudkar
 
 The calculations test how the order of a common input changes population growth. They reproduce the memory horizons, constrained schedules, growth reversals and numerical comparisons in the article and its *Computational notes* (Supplementary material S1).
 
